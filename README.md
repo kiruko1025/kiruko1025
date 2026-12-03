@@ -1,3 +1,3 @@
-Ann Arbor, MI, US (2600:1700:e4c0:3450::1c) · 9:18 PM EST · [clear, 34.1°F](https://open-meteo.com/) · [US AQI 63 · moderate](https://open-meteo.com/en/docs/air-quality-api "CAMS via Open-Meteo; modeled air quality") · ♫ not playing
+Ann Arbor, MI, US (2600:1700:e4c0:3450::1c) · 7:42 PM EST · [cloudy, 40.5°F](https://open-meteo.com/) · [US AQI 70 · moderate](https://open-meteo.com/en/docs/air-quality-api "CAMS via Open-Meteo; modeled air quality") · ♫ [La Rumba Del Perdón — ROSALÍA, Estrella Morente, Sílvia Pérez Cruz](https://open.spotify.com/track/3MTrgQB5BtBzbW7pUCHnUo)
 
-<img src="assets/weather-scene.svg?v=8384128e8ca3" width="100%" alt="Colorful ASCII skyline at night, 9:18 PM EST, clear" />
+<img src="assets/weather-scene.svg?v=d968ca84ad1b" width="100%" alt="Colorful ASCII skyline at night, 7:42 PM EST, cloudy" />
