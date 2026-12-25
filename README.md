@@ -1,3 +1,3 @@
-Ann Arbor, MI, US (2600:1700:e4c0:4430::2c) · 3:06 PM EST · [sunny, 28.6°F](https://open-meteo.com/) · [US AQI 31 · good](https://open-meteo.com/en/docs/air-quality-api "CAMS via Open-Meteo; modeled air quality") · ♫ not playing
+Ann Arbor, MI, US (2600:1700:e4c0:4430::2c) · 6:53 PM EST · [clear, 30°F](https://open-meteo.com/) · [US AQI 34 · good](https://open-meteo.com/en/docs/air-quality-api "CAMS via Open-Meteo; modeled air quality") · ♫ not playing
 
-<img src="assets/weather-scene.svg?v=63e3041e23ff" width="100%" alt="Colorful ASCII skyline at day, 3:06 PM EST, sunny" />
+<img src="assets/weather-scene.svg?v=f9eda28baa95" width="100%" alt="Colorful ASCII skyline at night, 6:53 PM EST, clear" />
